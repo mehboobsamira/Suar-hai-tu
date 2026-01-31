@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sakshi & Bhai 💙</title>
+
+
+
+<style>
+
+body{
+
+  margin:0;
+
+  font-family: 'Segoe UI', sans-serif;
+
+  background: linear-gradient(135deg,#141e30,#243b55);
+
+  color:white;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  height:100vh;
+
+}
+
+
+
+.card{
+
+  width:92%;
+
+  max-width:420px;
+
+  background: rgba(255,255,255,0.08);
+
+  border-radius:20px;
+
+  padding:22px;
+
+  box-shadow:0 20px 40px rgba(0,0,0,0.4);
+
+}
+
+
+
+h2{text-align:center;margin-top:0}
+
+p{text-align:center;font-size:14px;opacity:.9}
+
+
+
+button,input{
+
+  width:100%;
+
+  padding:12px;
+
+  margin:8px 0;
+
+  border:none;
+
+  border-radius:12px;
+
+  font-size:15px;
+
+}
+
+
+
+button{
+
+  background:white;
+
+  cursor:pointer;
+
+}
+
+
+
+input{text-align:center}
+
+
+
+.footer{
+
+  text-align:left;
+
+  margin-top:14px;
+
+  font-size:12px;
+
+  opacity:.7;
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="card" id="app"></div>
+
+
+
+<script>
+
+let step = 1;
+
+const app = document.getElementById("app");
+
+
+
+function load(){
+
+
+
+/* STEP 1 */
+
+if(step === 1){
+
+app.innerHTML = `
+
+<h2>Hey Sakshi 💙</h2>
+
+<p>
+
+Not a normal page 😌<br>
+
+Little love, little roast,<br>
+
+100% bhai-behen vibes 😄
+
+</p>
+
+<button onclick="next()">Start 🎮</button>
+
+`;
+
+}
+
+
+
+/* STEP 2 */
+
+if(step === 2){
+
+app.innerHTML = `
+
+<h2>Round 1 – Cute Roast 😄</h2>
+
+<button onclick="next()">Tu cartoon hai, par meri favourite cartoon 😌</button>
+
+<button onclick="next()">Dimag slow hai, par dil fast ❤️</button>
+
+<button onclick="next()">Har baat pe ladti hai, par bina tu boring lagta hai</button>
+
+`;
+
+}
+
+
+
+/* STEP 3 – PUZZLE */
+
+if(step === 3){
+
+app.innerHTML = `
+
+<h2>Puzzle Time 🧩</h2>
+
+<p>
+
+Unscramble this word 👇<br><br>
+
+<b>H I S R E B</b><br><br>
+
+Hint: Bhai ke liye sabse special relation 😌
+
+</p>
+
+<input id="ans" placeholder="Type answer here">
+
+<button onclick="checkPuzzle()">Check ✅</button>
+
+`;
+
+}
+
+
+
+/* STEP 4 */
+
+if(step === 4){
+
+app.innerHTML = `
+
+<h2>Correct 😄</h2>
+
+<p>
+
+Tu annoying hai 😜<br>
+
+Tu drama hai 😅<br>
+
+Par tu meri behen hai 💙<br><br>
+
+Ye roast nahi,<br>
+
+ye bhai ka sach hai 🤍
+
+</p>
+
+<button onclick="next()">Final 🎁</button>
+
+`;
+
+}
+
+
+
+/* STEP 5 */
+
+if(step === 5){
+
+app.innerHTML = `
+
+<h2>For You 🤍</h2>
+
+<p>
+
+Zindagi me sab change ho sakta hai,<br>
+
+par ek cheez fix hai —<br><br>
+
+<b>Tu meri behen hai<br>
+
+aur main hamesha tere saath hoon 💙</b>
+
+</p>
+
+
+
+<p>Game Completed 🎉</p>
+
+<div class="footer">Made by Mehboob 💙</div>
+
+`;
+
+}
+
+
+
+}
+
+
+
+function next(){
+
+step++;
+
+load();
+
+}
+
+
+
+function checkPuzzle(){
+
+let v = document.getElementById("ans").value.toUpperCase().trim();
+
+if(v === "SISTER"){
+
+  next();
+
+}else{
+
+  alert("Wrong 😝 Thoda socho behen");
+
+}
+
+}
+
+
+
+load();
+
+</script>
+
+
+
+</body>
+
+</html>
